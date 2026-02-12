@@ -1,0 +1,14 @@
+{
+  "name": "todo-redux",
+  "version": "1.0.0",
+  "description": "A simple ToDo app with Redux",
+  "scripts": {
+    "test": "jest --verbose",
+    "test:coverage": "jest --coverage"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "jsdom": "^24.0.0",
+    "redux": "^4.0.1"
+  }
+}
